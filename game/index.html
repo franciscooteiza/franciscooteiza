@@ -351,7 +351,13 @@ const UI = {
 
 const LEVEL_COLORS = { 1: 'var(--lvl1)', 2: 'var(--lvl2)', 3: 'var(--lvl3)', wild: 'var(--wild)' };
 
-let lang = localStorage.getItem('awrs-lang') || 'es';
+// localStorage throws in sandboxed frames (e.g. artifact/iframe embeds) — degrade to in-memory
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch { /* no persistence */ } },
+};
+
+let lang = store.get('awrs-lang') || 'es';
 let queue = [];   // [{level, es, en}]
 let index = 0;
 
@@ -456,7 +462,7 @@ function nextCard() {
 
 $('langBtn').addEventListener('click', () => {
   lang = lang === 'es' ? 'en' : 'es';
-  localStorage.setItem('awrs-lang', lang);
+  store.set('awrs-lang', lang);
   renderStatic();
 });
 $('fullRunBtn').addEventListener('click', () => startGame([1, 2, 3]));
