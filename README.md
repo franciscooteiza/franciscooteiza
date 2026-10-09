@@ -1,6 +1,6 @@
 # Francisco Oteiza
 
-Chilean operator and founder. Stanford GSB MBA '24. Previously ~8 years across private equity, investment banking, and a $4B family office (Inversiones Odisea, Villarica Partners).
+Chilean operator and founder. Stanford GSB MBA '24. Previously ~8 years across private equity, investment banking, and a multi-billion dollar family office.
 
 Today I run [Ezora Health](https://ezorahealth.com) — a women's wellness DTC brand I founded (Shopify, Klaviyo, Amazon, Meta) — and I'm building [Tu Marca en IA](https://tumarcaenia.com), a B2B AI-visibility product for the Chilean market.
 
